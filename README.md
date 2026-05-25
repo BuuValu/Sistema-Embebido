@@ -162,7 +162,7 @@ Bogotá, Colombia
 
 ---
 
-## 📚 Referencias
+## Referencias
 
 - [Arduino UNO Rev3 Datasheet](https://docs.arduino.cc/hardware/uno-rev3)
 - [FC-28 Soil Moisture Sensor Datasheet](https://handsontec.com/dataspecs/module/soil%20moisture%20sensor.pdf)
